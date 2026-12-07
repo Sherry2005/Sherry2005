@@ -17,4 +17,4 @@ Freelance AI engineer based in Luxor, Egypt, building LLM applications, RAG syst
 Python · SQL · JavaScript · LangChain · LangGraph · FastAPI · Next.js · FAISS · ChromaDB · pgvector · Streamlit
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/sherry-mohareb-204666277/) · [Upwork](https://www.upwork.com/freelancers/~01070253d651bed90e?mp_source=share) · heshmatsherry@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sherry-mohareb/) · [Upwork](https://www.upwork.com/freelancers/~01070253d651bed90e?mp_source=share) · heshmatsherry@gmail.com
